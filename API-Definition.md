@@ -1,5 +1,3 @@
-# Project 2 API Definition
-
 [/orders](#orders)
 - [Create Order](#create-order)
     - [Create Order Request](#create-order-request)
