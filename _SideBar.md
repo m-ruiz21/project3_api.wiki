@@ -1,4 +1,4 @@
-- [Home](https://github.com/m-ruiz21/project2_api/wik)
+- [Home](https://github.com/m-ruiz21/project2_api/wiki)
 - [Quick Start](https://github.com/m-ruiz21/project2_api/wiki/Quick-Start)
 - [Purpose and Scope](https://github.com/m-ruiz21/project2_api/wiki/Purpose-And-Scope)
 - [Tools and Services](https://github.com/m-ruiz21/project2_api/wiki/Tools-and-Services)
