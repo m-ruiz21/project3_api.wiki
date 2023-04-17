@@ -1,5 +1,7 @@
-The API serves to define and provide an intuitive interface for the front and back end to interact, while the backend works to abstract away all of the business and data access logic from front end and interface. 
+The API acts as a mediator between the front-end and backend systems. 
 
-Together, the backend and API are responsible for tasks such as storing and retrieving inventory, users, and sales data, processing sales transactions, and generating reports. They work in tandem with the purpose of providing a seamless and efficient experience for users of the Pom and Honey point of sales and inventory management application.
+Its primary function is to provide a simple and intuitive interface for communication, while abstracting away the complexity of business and data access logic. Meanwhile, the backend handles the heavy lifting of processing data and executing operations, ensuring that the system runs smoothly and efficiently. 
 
-In essence, the API allows the front-end to interact with the backend, while the backend handles the heavy lifting of processing data and performing the necessary operations. It allows the front end to not have to concern itself with business and data access implementations and only focus on applying them, allowing for a less coupled and more flexible code base.
+Together, the API and backend are responsible for tasks such as storing and retrieving inventory, processing sales transactions, generating reports, and more. By separating concerns, the API and backend allow for a more flexible and maintainable codebase, allowing developers to focus on building features rather than worrying about implementation details. 
+
+Overall, this seamless collaboration between the API and backend ensures a user-friendly experience for users of the Pom and Honey point of sales and inventory management application.
