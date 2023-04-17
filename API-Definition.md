@@ -813,7 +813,7 @@ Example:
 ## Get Y Report
 ### Get Y Report Request
 ```js
-GET /reports/xreport
+GET /reports/yreport
 ```
 
 ### Get Y Report Response
