@@ -1,3 +1,4 @@
+# Table of Contents #
 - [Home](https://github.com/m-ruiz21/project2_api/wiki)
 - [Quick Start](https://github.com/m-ruiz21/project2_api/wiki/Quick-Start)
 - [API Endpoint Reference](https://github.com/m-ruiz21/project2_api/wiki/API-Definition)
