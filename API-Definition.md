@@ -33,6 +33,23 @@
     - [Delete Menu Item Request](#delete-menu-item-request)
     - [Update Menu Item Response](#delete-menu-item-response)
 
+[/cutlery](#cutlery)
+- [Create Cutlery Item](#create-cutlery-item)
+    - [Create Cutlery Item Request](#create-cutlery-item-request)
+    - [Create Cutlery Item Response](#create-cutlery-response)
+- [Get Cutlery Item](#get-cutlery-by-name)
+    - [Get Cutlery Item Request](#get-cutlery-request)
+    - [Get Cutlery Item Response](#get-cultery-response)
+- [Get All Cutlery Items](#get-all-cutlery-items)
+    - [Get All Cutlery Items Request](#get-all-cutlery-items-request)
+    - [Get All Cutlery Items Response](#get-all-cutlery-items-response)
+- [Update Cutlery Item](#update-cutlery-item)
+    - [Update Cutlery Item Request](#update-cutlery-item-request)
+    - [Update Cutlery Item Response](#update-cutlery-item-response)
+- [Delete Cutlery Item](#delete-cutlery-item)
+    - [Delete Cutlery Item Request](#delete-cutlery-item-request)
+    - [Update Cutlery Item Response](#delete-cultery-item-response)
+
 [/inventory ](#inventory)
 - [Get All Inventory](#get-all-inventory)
     - [Get All Inventory Request](#get-all-inventory-request)
@@ -484,6 +501,194 @@ Example:
 ```json
 {
     "error" : "Menu Item 'cow' not found"
+}
+```
+
+# /cutlery
+## Create Cutlery Item 
+
+### Create Cutlery Item Request
+
+```js
+POST /cutlery
+```
+
+```json
+{
+    "name": "plate",
+    "quantity": 1000
+}
+```
+
+### Create Menu Item Response
+
+#### Successful Creation
+```js
+201 Created
+```
+
+Returns: created object
+Example:
+```json
+{
+    "name": "plate",
+    "quantity": 1000
+}
+```
+
+#### Error
+Will return error code + message.
+
+Example:
+```js
+400 Bad Request
+```
+```json
+{
+    "error": "Cutlery Item with name 'plate' already exists"
+}
+```
+
+## Get Cutlery By Name 
+
+### Get Cutlery Request
+```js
+GET /cutlery/{name}
+```
+
+### Get Cutlery Response
+
+#### Successful Request 
+```js
+200 Ok 
+```
+
+Returns: requested object
+Example:
+```json
+{
+    "name": "plate",
+    "quantity": 1000
+}
+```
+
+#### Error
+Will return error code + message.
+
+Example:
+```js
+404 Not Found 
+```
+```json
+{
+    "error": "Cutlery Item 'Cow' not found"
+}
+```
+
+## Get All Cutlery Items 
+
+### Get All Cutlery Items Request
+```js
+GET /cutlery
+```
+
+### Get All Menu Items Response
+
+#### Successful Request 
+```js
+200 Ok 
+```
+
+Returns: list of cutlery
+Example:
+```json
+{
+    [
+       {
+            "name": "plate",
+            "quantity": 1000
+        },
+        {
+            "name": "bowl",
+            "quantity": 1000
+        }
+    ]
+}
+```
+
+#### Error
+Will return error code.
+
+Example:
+```js
+500 Internal Server Error 
+```
+
+## Update Cutlery Item
+
+### Update Cutlery Item Request
+```js
+PUT /cutlery/{name}
+```
+```json
+{
+    "name": "plate",
+    "quantity": 2000
+}
+```
+
+### Update Menu Item Response
+
+#### Successful Update 
+```js
+200 Ok 
+```
+Returns: updated object
+Example:
+```json
+{
+    "name": "plate",
+    "quantity": 2000
+}
+```
+
+#### Error
+Will return error code + message.
+
+Example:
+```js
+404 Not Found 
+```
+```json
+{
+    "error": "Cutlery Item 'burrito' not found"
+}
+```
+
+## Delete Cutlery Item 
+
+### Delete Cutlery Request
+```js
+DELETE /cutlery/{name}
+```
+
+### Delete Cutlery Response
+
+#### Successful Deletion 
+```js
+204 No Content 
+```
+
+#### Error
+Will return error code + message.
+
+Example:
+```js
+404 Not Found 
+```
+```json
+{
+    "error": "Cutlery Item 'cow' not found"
 }
 ```
 
