@@ -58,6 +58,14 @@
     - [Delete Inventory Request](#delete-inventory-request)
     - [Update Inventory Response](#delete-inventory-response)
 
+[/reports](#reports)
+- [Get X Report](#get-x-report)
+    - [Get X Report Request](#get-x-report-request)
+    - [Get X Report Response](#get-x-report-response)
+- [Get Y Report](#get-y-report)
+    - [Get Y Report Request](#get-y-report-request)
+    - [Get Y Report Response](#get-y-report-response)  
+
 # /orders
 ## Create Order
 
@@ -769,6 +777,73 @@ Example:
 ```
 ```json
 {
-    "error" : "Inventory Cutlery 'hand' not found"
+    "error": "Inventory Cutlery 'hand' not found"
+}
+```
+
+# Reports #
+## Get X Report
+### Get X Report Request
+```js
+GET /reports/xreport
+```
+### Get X Report Response
+#### Successful Request
+```js
+200 Ok 
+```
+```json
+{
+     "sales": 1240.21
+}
+```
+#### Failed Request
+Will return error code and error.
+
+Example:
+```js
+500 Internal Server Error 
+```
+```json
+{
+    "error": "internal error occurred when getting x report"
+}
+```
+
+## Get Y Report
+### Get Y Report Request
+```js
+GET /reports/xreport
+```
+
+### Get Y Report Response
+### Successful Requets
+Returns 200 response and sales history.
+
+```js
+200 Ok 
+```
+```json
+{
+   [
+     "02-28-2022": 1391.03,
+     "03-01-2022": 1121.02,
+     "04-02-2022": 1191.04,
+     "05-03-2022": 1691.08,
+     "06-04-2022": 2391.43
+   ]
+}
+```
+
+### Failed Request
+Will return error code and error.
+
+Example:
+```js
+500 Internal Server Error 
+```
+```json
+{
+    "error": "internal error occurred when getting x report"
 }
 ```
