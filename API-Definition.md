@@ -65,6 +65,9 @@
 - [Get Z Report](#get-z-report)
     - [Get Z Report Request](#get-z-report-request)
     - [Get Z Report Response](#get-z-report-response)  
+- [Get Excess Report](#get-excess-report)
+    - [Get Excess Report Request](#get-excess-report-request)
+    - [Get Excess Report Request](#get-excess-report-request)
 
 # /orders
 ## Create Order
@@ -845,5 +848,44 @@ Example:
 ```json
 {
     "error": "internal error occurred when getting z report"
+}
+```
+
+## Get Excess Report
+### Get Excess Report Request
+```js
+GET /reports/excess-report
+```
+
+#### Successful Request
+```js
+200 Ok 
+```
+```json
+{
+  [
+    {
+        "menuItemName": "extra meat",
+        "quantity": 2000,
+        "amountSold": 0
+    },
+    {
+        "menuItemName": "extra dressing",
+        "quantity": 2000,
+        "amountSold": 0
+    }
+  ]
+}
+```
+#### Failed Request
+Will return error code and error.
+
+Example:
+```js
+500 Internal Server Error 
+```
+```json
+{
+    "error": "internal error occurred when getting x report"
 }
 ```
