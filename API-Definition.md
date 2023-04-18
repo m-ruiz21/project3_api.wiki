@@ -810,14 +810,14 @@ Example:
 }
 ```
 
-## Get Y Report
-### Get Y Report Request
+## Get Z Report
+### Get Z Report Request
 ```js
-GET /reports/yreport
+GET /reports/zreport
 ```
 
-### Get Y Report Response
-### Successful Requets
+### Get Z Report Response
+### Successful Request
 Returns 200 response and sales history.
 
 ```js
@@ -844,6 +844,6 @@ Example:
 ```
 ```json
 {
-    "error": "internal error occurred when getting x report"
+    "error": "internal error occurred when getting z report"
 }
 ```
