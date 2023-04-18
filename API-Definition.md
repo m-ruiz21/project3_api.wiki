@@ -62,9 +62,9 @@
 - [Get X Report](#get-x-report)
     - [Get X Report Request](#get-x-report-request)
     - [Get X Report Response](#get-x-report-response)
-- [Get Y Report](#get-y-report)
-    - [Get Y Report Request](#get-y-report-request)
-    - [Get Y Report Response](#get-y-report-response)  
+- [Get Z Report](#get-z-report)
+    - [Get Z Report Request](#get-z-report-request)
+    - [Get Z Report Response](#get-z-report-response)  
 
 # /orders
 ## Create Order
