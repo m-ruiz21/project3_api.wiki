@@ -639,7 +639,7 @@ Example:
 
 ### Update Cutlery Item Request
 ```js
-PUT /cutlery/{name}
+PUT /cutlery
 ```
 ```json
 {
