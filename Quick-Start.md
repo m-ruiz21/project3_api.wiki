@@ -1,4 +1,4 @@
-Note, it's important to install .NET version 6.0 or newer before starting any of these steps aside from cloning the repository. 
+**Requirements**: .NET version 6.0 or newer.
 
 **Clone the Github Repository:**
 ```bash
