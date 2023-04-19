@@ -818,6 +818,7 @@ Example:
 ```js
 GET /reports/zreport
 ```
+parameters: pageNumber = 100, pageSize = 50
 
 ### Get Z Report Response
 ### Successful Request
@@ -857,6 +858,12 @@ Example:
 GET /reports/excess-report
 ```
 
+```json
+{
+    "fromDate": "2023-03-21"  
+}
+```
+
 #### Successful Request
 ```js
 200 Ok 
@@ -886,6 +893,63 @@ Example:
 ```
 ```json
 {
-    "error": "internal error occurred when getting x report"
+    "error": "internal error occurred when getting excess report"
+}
+```
+
+## Get Sales Report
+### Get Sales Report Request
+```js
+GET /reports/sales-report
+```
+
+```json
+{
+    "startDate": "2023-03-21",
+    "endDate": "2023-02-21",
+    "menuItem": "pita"
+}
+```
+
+#### Successful Request
+```js
+200 Ok 
+```
+```json
+{
+  [
+    {
+        "sold": 139,
+        "date": "2023-01-21T00:00:00"
+    },
+    {
+        "sold": 131,
+        "date": "2023-01-22T00:00:00"
+    },
+    {
+        "sold": 77,
+        "date": "2023-01-23T00:00:00"
+    },
+    {
+        "sold": 155,
+        "date": "2023-01-24T00:00:00"
+    },
+    {
+        "sold": 0,
+        "date": "2023-01-25T00:00:00"
+    }
+  ]
+}
+```
+#### Failed Request
+Will return error code and error.
+
+Example:
+```js
+500 Internal Server Error 
+```
+```json
+{
+    "error": "internal error occurred when getting sales report"
 }
 ```
