@@ -855,7 +855,7 @@ Example:
 ## Get Excess Report
 ### Get Excess Report Request
 ```js
-GET /reports/excess-report
+POST /reports/excess-report
 ```
 
 ```json
@@ -900,7 +900,7 @@ Example:
 ## Get Sales Report
 ### Get Sales Report Request
 ```js
-GET /reports/sales-report
+POST /reports/sales-report
 ```
 
 ```json
