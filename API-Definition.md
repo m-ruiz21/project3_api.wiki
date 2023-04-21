@@ -68,6 +68,9 @@
 - [Get Excess Report](#get-excess-report)
     - [Get Excess Report Request](#get-excess-report-request)
     - [Get Excess Report Request](#get-excess-report-request)
+- [Get Sales Report](#get-sales-report)
+    - [Get Sales Report Request](#get-sales-report-request)
+    - [Get Sales Report Request](#get-sales-report-request)
 
 # /orders
 ## Create Order
@@ -86,8 +89,7 @@ POST /orders
         "drink",
         "tomato",
         "tahini"
-    ],
-    "price" : 8.34
+    ]
 }
 ```
 
@@ -213,8 +215,7 @@ PUT /orders/{id}
         "falafel",
         "drink",
         "tomato",
-    ],
-    "price" : 8.34
+    ]
 }
 ```
 
