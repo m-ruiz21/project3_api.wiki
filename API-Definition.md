@@ -440,7 +440,7 @@ Example:
 
 ### Update Menu Item Request
 ```js
-PUT /menu-item/{name}
+PUT /menu-item
 ```
 ```json
 {
